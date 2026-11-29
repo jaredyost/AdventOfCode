@@ -24,5 +24,6 @@
     <ProjectReference Include="..\Solvers\Y2023\Y2023.csproj" />
     <ProjectReference Include="..\Solvers\Y2024\Y2024.csproj" />
     <ProjectReference Include="..\Solvers\Y2025\Y2025.csproj" />
+    <ProjectReference Include="..\Solvers\Y2026\Y2026.csproj" />
   </ItemGroup>
 </Project>

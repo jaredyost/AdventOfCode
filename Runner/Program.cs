@@ -9,6 +9,7 @@ List<Assembly> assemblies =
     Assembly.GetAssembly(typeof(AdventOfCode.Solvers.Y2023.BaseDay2023))!,
     Assembly.GetAssembly(typeof(AdventOfCode.Solvers.Y2024.BaseDay2024))!,
     Assembly.GetAssembly(typeof(AdventOfCode.Solvers.Y2025.BaseDay2025))!,
+    Assembly.GetAssembly(typeof(AdventOfCode.Solvers.Y2026.BaseDay2026))!,
 ];
 
 if (args.Length == 0)
