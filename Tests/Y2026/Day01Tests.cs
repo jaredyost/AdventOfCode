@@ -13,6 +13,27 @@ namespace AdventOfCode.Tests.Y2026
             string[] TestInput =
             [
                 // csharpier-ignore-start
+                "57",
+                "57",
+                "55",
+                "57",
+                "76",
+                "78",
+                "57",
+                "45",
+                "43",
+                "78",
+                "43",
+                "76",
+                "43",
+                "78",
+                "57",
+                "45",
+                "57",
+                "76",
+                "43",
+                "43",
+                "76",
                 // csharpier-ignore-end
             ];
 
@@ -20,7 +41,7 @@ namespace AdventOfCode.Tests.Y2026
             string result = await solver.SolvePart1(TestInput);
 
             // Assert
-            Assert.AreEqual("", result);
+            Assert.AreEqual("186276", result);
         }
 
         [TestMethod]
@@ -31,6 +52,27 @@ namespace AdventOfCode.Tests.Y2026
             string[] TestInput =
             [
                 // csharpier-ignore-start
+                "57",
+                "57",
+                "55",
+                "57",
+                "76",
+                "78",
+                "57",
+                "45",
+                "43",
+                "78",
+                "43",
+                "76",
+                "43",
+                "78",
+                "57",
+                "45",
+                "57",
+                "76",
+                "43",
+                "43",
+                "76",
                 // csharpier-ignore-end
             ];
 
@@ -38,7 +80,7 @@ namespace AdventOfCode.Tests.Y2026
             string result = await solver.SolvePart2(TestInput);
 
             // Assert
-            Assert.AreEqual("", result);
+            Assert.AreEqual("193050", result);
         }
 
         [TestMethod]
@@ -51,7 +93,7 @@ namespace AdventOfCode.Tests.Y2026
             string result = await solver.SolvePart1(solver.ProblemInput);
 
             // Assert
-            Assert.AreEqual("", result);
+            Assert.AreEqual("128108430", result);
         }
 
         [TestMethod]
@@ -64,7 +106,7 @@ namespace AdventOfCode.Tests.Y2026
             string result = await solver.SolvePart2(solver.ProblemInput);
 
             // Assert
-            Assert.AreEqual("", result);
+            Assert.AreEqual("511511116", result);
         }
     }
 }
